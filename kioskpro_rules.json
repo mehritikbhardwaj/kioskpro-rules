@@ -1,18 +1,18 @@
 {
-  "version": "2.3.2",
-  "latestAppVersion": "2.3.2",
+  "version": "2.3.3",
+  "latestAppVersion": "2.3.3",
   "appDownloadUrl": "https://github.com/mehritikbhardwaj/kioskpro-rules/releases/latest/download/KioskPro.exe",
   "patchDownloadUrl": "https://github.com/mehritikbhardwaj/kioskpro-rules/releases/latest/download/KioskPro_Patch.zip",
-  "releaseNotes": "KioskPro v2.3.2 - Autonomous Screen Intelligence (One-time Full HTML dump per unique screen, live DevTools inspection & export).",
+  "releaseNotes": "KioskPro v2.3.3 - Fix GPS auto-detect & navigation, safe standard selectors, and resilient modal detection.",
   "selectors": {
-    "gps_connect": "button:contains('CONNECT DEVICE'), button:contains('CONNECT'), input[value*='CONNECT']",
-    "gps_get_location": "button:contains('GET LOCATION'), input[value*='GET LOCATION']",
-    "gps_proceed": "button:contains('PROCEED'), input[value*='PROCEED'], button.proceedbutton",
+    "gps_connect": "button.btn-connect, input[value*='CONNECT']",
+    "gps_get_location": "button.btn-location, input[value*='GET LOCATION']",
+    "gps_proceed": "button.proceedbutton, button#btnProceed, input[value*='PROCEED']",
     "aeps_proceed": "button.proceedbutton, button#btnProceed",
     "login_proceed": "button[type='submit'], button.proceedbutton",
     "cif_input": "input[placeholder*='CIF' i], #outlined-disabled",
     "amount_input": "input[placeholder*='Amount' i], #outlined-basic",
-    "receipt_another_payment": "button:contains('ANOTHER PAYMENT')"
+    "receipt_another_payment": "button.btn-another, input[value*='ANOTHER']"
   },
   "dynamicPatches": [
     {
